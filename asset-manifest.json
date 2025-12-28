@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/tp10-react.git/static/css/main.f855e6bc.css",
+    "main.js": "/tp10-react.git/static/js/main.e9cfa16d.js",
+    "static/js/453.b76e0216.chunk.js": "/tp10-react.git/static/js/453.b76e0216.chunk.js",
+    "static/media/logo.png": "/tp10-react.git/static/media/logo.abc303120b055990ab99.png",
+    "index.html": "/tp10-react.git/index.html",
+    "main.f855e6bc.css.map": "/tp10-react.git/static/css/main.f855e6bc.css.map",
+    "main.e9cfa16d.js.map": "/tp10-react.git/static/js/main.e9cfa16d.js.map",
+    "453.b76e0216.chunk.js.map": "/tp10-react.git/static/js/453.b76e0216.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.e9cfa16d.js"
+  ]
+}
